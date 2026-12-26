@@ -1,0 +1,9 @@
+Dec 26 05:08:01 soc-lab sshd[1201]: Failed password for invalid user admin from 203.0.113.10 port 51234 ssh2
+Dec 26 05:08:20 soc-lab sshd[1202]: Failed password for root from 203.0.113.10 port 51235 ssh2
+Dec 26 05:08:41 soc-lab sshd[1203]: Failed password for invalid user ubuntu from 203.0.113.10 port 51236 ssh2
+Dec 26 05:09:02 soc-lab sshd[1204]: Failed password for invalid user admin from 203.0.113.10 port 51237 ssh2
+Dec 26 05:09:25 soc-lab sshd[1205]: Failed password for root from 203.0.113.10 port 51238 ssh2
+Dec 26 05:09:47 soc-lab sshd[1206]: Failed password for invalid user pi from 203.0.113.10 port 51239 ssh2
+Dec 26 05:45:10 soc-lab sshd[1210]: Failed password for mohamed from 203.0.113.77 port 51300 ssh2
+Dec 26 05:51:33 soc-lab sshd[1211]: Accepted password for mohamed from 192.168.1.5 port 51400 ssh2
+Dec 26 05:52:01 soc-lab CRON[1300]: (root) CMD (run-parts /etc/cron.hourly)

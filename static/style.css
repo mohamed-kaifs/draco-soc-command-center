@@ -1,0 +1,42 @@
+/* Draco SOC Command Center - dark SOC dashboard theme */
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 24px;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  background: #0b1220; color: #e5edf7;
+}
+header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; }
+h1 { margin: 0; font-size: 28px; }
+.subtitle { margin: 4px 0 0; color: #8fa3bf; }
+.badges { display: flex; gap: 8px; flex-wrap: wrap; }
+.badge {
+  background: #13233f; border: 1px solid #24406e; color: #bcd3f5;
+  padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;
+}
+.badge.muted { color: #8fa3bf; font-weight: 400; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 20px 0; }
+.card {
+  background: #101c33; border: 1px solid #1e3357; border-radius: 12px;
+  padding: 18px; margin-bottom: 16px;
+}
+.kpi { text-align: center; margin-bottom: 0; }
+.kpi-value { display: block; font-size: 36px; font-weight: 700; }
+.kpi-label { color: #8fa3bf; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+.red { color: #f87171; } .amber { color: #fbbf24; } .green { color: #34d399; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.grid .card { margin-bottom: 16px; }
+.grid canvas { max-height: 280px; }
+h2 { margin: 0 0 14px; font-size: 17px; }
+.hint { color: #8fa3bf; font-size: 13px; font-weight: 400; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #1e3357; vertical-align: top; }
+th { color: #8fa3bf; text-transform: uppercase; font-size: 12px; letter-spacing: .05em; }
+.muted { color: #8fa3bf; }
+code { background: #0b1220; padding: 2px 6px; border-radius: 4px; color: #93c5fd; }
+.sev { padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; text-transform: uppercase; }
+.sev-critical { background: #7f1d1d; color: #fecaca; }
+.sev-high { background: #991b1b; color: #fee2e2; }
+.sev-medium { background: #92400e; color: #fde68a; }
+.sev-low { background: #1e3a5f; color: #bfdbfe; }
+.sev-info { background: #1f2937; color: #d1d5db; }
+footer { color: #64748b; font-size: 13px; margin-top: 8px; }

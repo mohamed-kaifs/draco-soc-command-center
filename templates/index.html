@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Draco SOC Command Center</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🐉 Draco SOC Command Center</h1>
+      <p class="subtitle">Suricata IDS + SSH authentication monitoring · home-lab project by Mohamed Kaif</p>
+    </div>
+    <div class="badges">
+      <span id="mode-badge" class="badge">loading…</span>
+      <span id="ufw-badge" class="badge">UFW: …</span>
+      <span id="updated" class="badge muted"></span>
+    </div>
+  </header>
+
+  <!-- KPI cards -->
+  <section class="kpis">
+    <div class="card kpi"><span class="kpi-value" id="kpi-total">–</span><span class="kpi-label">Total events</span></div>
+    <div class="card kpi"><span class="kpi-value red" id="kpi-alerts">–</span><span class="kpi-label">IDS alerts</span></div>
+    <div class="card kpi"><span class="kpi-value amber" id="kpi-failed">–</span><span class="kpi-label">SSH failed logins</span></div>
+    <div class="card kpi"><span class="kpi-value green" id="kpi-success">–</span><span class="kpi-label">SSH successful logins</span></div>
+    <div class="card kpi"><span class="kpi-value red" id="kpi-blocks">–</span><span class="kpi-label">Block candidates</span></div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Events by severity</h2>
+      <canvas id="severity-chart" height="220"></canvas>
+    </div>
+    <div class="card">
+      <h2>Top source IPs</h2>
+      <canvas id="ips-chart" height="220"></canvas>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🚫 Brute-force block candidates <span class="hint" id="rule-hint"></span></h2>
+    <table>
+      <thead><tr><th>Source IP</th><th>Failures in window</th><th>Users targeted</th><th>MITRE ATT&amp;CK</th><th>UFW action</th></tr></thead>
+      <tbody id="candidates-body"><tr><td colspan="5" class="muted">Loading…</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Recent events</h2>
+    <table>
+      <thead><tr><th>Time</th><th>Source</th><th>Severity</th><th>Source IP</th><th>Event</th><th>MITRE</th></tr></thead>
+      <tbody id="events-body"><tr><td colspan="6" class="muted">Loading…</td></tr></tbody>
+    </table>
+  </section>
+
+  <footer>
+    Lab project — demo data uses RFC 5737 documentation IPs. UFW blocking is dry-run by default.
+    Auto-refreshes every 10 seconds from <code>/api/summary</code>.
+  </footer>
+
+  <script src="{{ url_for('static', filename='vendor/chart.umd.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
